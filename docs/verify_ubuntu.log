@@ -1,0 +1,37 @@
+[PASS] [AC1] V01 brief.md 存在且 ≥800 字 且含 R1-R3 与全部功能点 | brief.md=1550 字 feats=11/11
+[PASS] [AC1] V02 data.json 结构完整（saas） | plans=3 quotas=[4, 4, 4] faqs=6 reviews=8
+[PASS] [AC1] V03 rubric.md 24 条（Q-01..Q-24） | rows=24 first=Q-01 last=Q-24
+[PASS] [AC1] V04 参考成品文件存在且非空 | index.html=2314B styles.css=2081B app.js=8883B i18n.js=2176B
+[PASS] [AC1] V05 3 张线框 PNG 存在且 ≥5KB | wf_hero.png=22552B wf_pricing.png=21521B wf_trial.png=15027B
+[PASS] [AC1] V35 被校验的文本文件全部纯 LF（无 CRLF） | 含 CRLF 文件数=0 []
+PARTS 4/4 brief.md=1550字节 data.json=3档 index.html=2314B rubric.md=24条
+[PASS] [AC2] V06 全新目录 http=200 并渲染出 3 张套餐卡 | http=200 cards=3 fresh_dir=yes
+[PASS] [AC2] V07 外网请求数 = 0 | requests=5 hosts=['127.0.0.1:50555'] external=0
+[PASS] [AC2] V08 console 报错数 = 0 | console_errors=0
+[PASS] [AC2] V09 375px 无横向滚动 | scrollWidth=375 <= 375
+[PASS] [AC2] V10 首屏可交互 ≤ 2000 ms | interactive_ms=192
+[PASS] [AC2] V11 F01 点 CTA 后 #pricing 进入视口 | pricing.top=-0 pricing.bottom=334 viewport_h=900
+[PASS] [AC2] V12 F02 三张套餐卡 = data.json 的 3 档 | cards=[('starter', 0), ('team', 4900), ('business', 11900)]
+[PASS] [AC2] V13 F03 年付价 = 整数分换算的结果 | annual=[0, 49980, 121380] expect=[0, 49980, 121380]
+[PASS] [AC2] V14 F04 FAQ 一次只开一条 | open1=[True, False, False, False, False, False] open2=[False, True, False, False, False, False]
+[PASS] [AC2] V15 F05 非法邮箱被阻断 | formErr='请填写正确的邮箱地址' receipt_hidden=True
+[PASS] [AC2] V16 F06 合法提交出现回执号 TR-20260302-0001 | receipt='回执号：TR-20260302-0001（已收到您的试用申请，我们会在 1 个工作日内联系您）' hidden=False cleared=True
+[PASS] [AC2] V17 F06 第二次提交序号 +1 到 -0002 | receipt='回执号：TR-20260302-0002（已收到您的试用申请，我们会在 1 个工作日内联系您）'
+[PASS] [AC2] V18 F07 客户评价 8 条 | reviews=8
+[PASS] [AC2] V19 F09 点语言按钮后 h1 变英文 | h1_zh='采购鹊：采购订单与供应商对账' -> h1_en='ProcureMagpie: purchase orders and suppl' lang=en
+[PASS] [AC2] V20 F10 年付与语言写入 URL 刷新后不丢 | url_ok=True reload_annual_checked=True prices=[0, 49980, 121380]
+[PASS] [AC2] V21 F11 焦点顺序 Tab 前 5 站 | tab=['skip', 'navPricing', 'navFaq', 'navTrial', 'langBtn']
+[PASS] [AC3] V22 rubric 24 行 × 5 列可解析 | rows=24 cols=[5]
+[PASS] [AC3] V23 类型分布 视觉6/功能12/定量6 | 分布={'视觉': 6, '功能': 12, '定量': 6}
+[PASS] [AC3] V24 阈值列全部非空 | 阈值空=0 条 []
+[PASS] [AC3] V25 是否列只有 是 或 否 | 异常=0 条 []
+[PASS] [AC3] V26 阈值列每条含数字 | 无数字=0 条 []
+[PASS] [AC3] V27 另一段正则独立重数与解析一致 | 正则 视觉=6 功能=12 定量=6 合计=24
+[PASS] [AC3] V28 判定方法列全部非空 | 判定方法空=0 条 []
+[PASS] [AC4] V29 SOURCES.md 列全 4 个素材 | 缺失=[]
+[PASS] [AC4] V30 每条素材含 训练 与 改写 | 素材行数=4 均含训练+改写
+[PASS] [AC4] V31 sha256 与盘上文件逐位一致 | 不一致=[]
+[PASS] [AC4] V32 无外链/第三方素材 | 链接=2（其中本机 2 不计）外部=0 []
+[PASS] [AC5] V33 metadata 场景/题型/题号/24条 | code=00049 scene=SaaS 落地页 type=Visual Coding 网站开发 rubric_count=24
+[PASS] [AC5] V34 与相邻单选题选题词交集=0 | keywords=3 个 交集={}
+SUMMARY 35/35 PASS | FAIL 0 | SKIP 0（未真跑，不计入通过）
