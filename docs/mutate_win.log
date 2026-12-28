@@ -1,0 +1,8 @@
+[CAUGHT ] M01 年付换算翻倍 -> V13 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V13 F03 年付价 = 整数分换算的结果 | annual=[0, 99960, 242760] expect=[0, 49980, 121380]
+[CAUGHT ] M02 FAQ 全部展开不再手风琴 -> V15/V14 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V14 F04 FAQ 一次只开一条 | open1=[True, True, True, True, True, True] open2=[True, True, True, True, True, True]
+[CAUGHT ] M03 邮箱校验被删 -> V16/V15 必红 | reference/app.js | 2 条 FAIL: [FAIL] [AC2] V15 F05 非法邮箱被阻断 | formErr='' receipt_hidden=False
+[CAUGHT ] M04 回执序号恒为 1 -> V18/V17 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V17 F06 第二次提交序号 +1 到 -0002 | receipt='回执号：TR-20260302-0001（已收到您的试用申请，我们会在 1 个工作日内联系您）'
+[CAUGHT ] M05 评价只渲染 4 条 -> V19/V18 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V18 F07 客户评价 8 条 | reviews=4
+[CAUGHT ] M06 套餐名渲染成 code -> V12 必红 | reference/app.js | 1 条 FAIL: [FAIL] [AC2] V12 F02 三张套餐卡 = data.json 的 3 档 | cards=[('starter', 0), ('team', 4900), ('business', 11900)]
+MUTATION 抓到 6/6（每条 [CAUGHT] = 故意改坏后 verify 正确地变红；看的是 MISSED 与 INVALID 是否为 0）
+CAUGHT 6 / MISSED 0 / INVALID 0

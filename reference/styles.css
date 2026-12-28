@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.5;color:#16181d;background:#f7f8fa}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:8px;z-index:9}
+.skip:focus{left:8px}
+.hdr{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;padding:12px 16px;background:#0f2a43;color:#fff}
+.hdr a{color:#fff;margin-right:12px}
+.brand{font-weight:700}
+main{padding:16px;max-width:960px;margin:0 auto}
+h1{font-size:1.6rem}
+section{margin:24px 0}
+.plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.plan-card{background:#fff;border:1px solid #dde3ea;border-radius:8px;padding:12px}
+.plan-price{font-size:1.25rem;font-weight:700}
+.faq-item{border:1px solid #dde3ea;border-radius:8px;margin-bottom:8px;background:#fff}
+.faq-q{width:100%;text-align:left;padding:10px;background:none;border:0;font:inherit;cursor:pointer;color:#16181d}
+.faq-a{padding:0 10px 10px}
+#reviewList{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.searchbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+#quotaTable{width:100%;border-collapse:collapse;background:#fff;margin:8px 0}
+#quotaTable th,#quotaTable td{border-bottom:1px solid #e3e8ee;padding:6px 8px;text-align:left}
+.plan-save{margin:0;color:#0a7a3d;font-weight:700}
+.review{background:#fff;border:1px solid #dde3ea;border-radius:8px;padding:12px}
+input,select,textarea,button{font:inherit}
+input{padding:6px 8px;border:1px solid #c5ced9;border-radius:6px;max-width:100%}
+button{padding:6px 12px;border:1px solid #0f2a43;background:#0f2a43;color:#fff;border-radius:6px;cursor:pointer}
+button:disabled{background:#b9c2cc;border-color:#b9c2cc;cursor:not-allowed}
+.fld{display:flex;flex-direction:column;gap:4px;margin-bottom:10px;max-width:420px}
+#formErr{color:#b00020;min-height:1.2em}
+#receipt{background:#e8f5e9;border:1px solid #66bb6a;padding:8px;border-radius:6px}
+[hidden]{display:none !important}

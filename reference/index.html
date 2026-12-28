@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>采购鹊 · 采购订单与供应商对账</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main" data-i18n="skip">跳到正文</a>
+<header class="hdr">
+  <span class="brand" id="brand" data-i18n="brand">采购鹊</span>
+  <nav aria-label="main">
+    <a id="navPricing" href="#pricing" data-i18n="nav.pricing">定价</a>
+    <a id="navFaq" href="#faq" data-i18n="nav.faq">常见问题</a>
+    <a id="navTrial" href="#trial" data-i18n="nav.trial">申请试用</a>
+    <button id="langBtn" type="button" data-i18n="lang.switch">EN</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section id="hero">
+    <h1 id="h1" data-i18n="h1"></h1>
+    <p id="lead" data-i18n="lead"></p>
+    <button id="ctaHero" type="button" data-i18n="cta"></button>
+  </section>
+  <section id="pricing">
+    <h2 id="pricingTitle" data-i18n="pricing"></h2>
+    <div id="billToggle" role="radiogroup" aria-label="billing">
+      <label><input type="radio" name="billing" value="monthly" checked><span data-i18n="monthly">月付</span></label>
+      <label><input type="radio" name="billing" value="annual"><span data-i18n="annual">年付</span></label>
+    </div>
+    <div id="planGrid" class="plan-grid"></div>
+  </section>
+  <section id="faq">
+    <h2 data-i18n="faq"></h2>
+    <div id="faqList"></div>
+  </section>
+  <section id="reviews">
+    <h2 data-i18n="reviews"></h2>
+    <div id="reviewList"></div>
+  </section>
+  <section id="trial">
+    <h2 data-i18n="trial"></h2>
+    <form id="trialForm" novalidate>
+      <div class="fld"><label for="tName" data-i18n="f.name"></label><input id="tName" name="name"></div>
+      <div class="fld"><label for="tEmail" data-i18n="f.email"></label><input id="tEmail" name="email" type="email"></div>
+      <div class="fld"><label for="tCompany" data-i18n="f.company"></label><input id="tCompany" name="company"></div>
+      <p id="formErr" role="alert" aria-live="assertive"></p>
+      <button id="tSubmit" type="submit" data-i18n="f.submit"></button>
+    </form>
+    <p id="receipt" hidden></p>
+  </section>
+</main>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

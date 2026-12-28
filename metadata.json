@@ -1,0 +1,36 @@
+{
+ "code": "00049",
+ "scene": "SaaS 落地页",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "困难",
+ "pid": "8328",
+ "title": "B1 Visual Coding 网站开发·SaaS 落地页·困难·#00049",
+ "topic": "「采购鹊」采购订单与供应商对账 SaaS 的落地页——三档套餐月付/年付切换、双语、URL 状态、FAQ 折叠、试用申请表单",
+ "brand": "采购鹊",
+ "brand_en": "ProcureMagpie",
+ "rubric_count": 24,
+ "rubric_split": {
+  "视觉": 6,
+  "功能": 12,
+  "定量": 6
+ },
+ "func_points": [
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "F11"
+ ],
+ "keywords": [
+  "采购鹊",
+  "采购订单",
+  "供应商对账"
+ ],
+ "data_shape": "plans=3 faqs=6 reviews=8 quota_labels=4"
+}

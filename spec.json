@@ -1,0 +1,67 @@
+{
+ "code": "00049",
+ "diff": "hard",
+ "brand": "采购鹊",
+ "brand_en": "ProcureMagpie",
+ "desc": "采购订单与供应商对账",
+ "desc_en": "purchase orders and supplier reconciliation",
+ "topic": "「采购鹊」采购订单与供应商对账 SaaS 的落地页——三档套餐月付/年付切换、双语、URL 状态、FAQ 折叠、试用申请表单",
+ "keywords": [
+  "采购鹊",
+  "采购订单",
+  "供应商对账"
+ ],
+ "plans": [
+  [
+   "starter",
+   "入门版",
+   "Starter",
+   0
+  ],
+  [
+   "team",
+   "团队版",
+   "Team",
+   4900
+  ],
+  [
+   "business",
+   "企业版",
+   "Business",
+   11900
+  ]
+ ],
+ "discount_bp": 8500,
+ "quota_labels": [
+  "供应商",
+  "月订单",
+  "审批流",
+  "对账单/月"
+ ],
+ "quota_vals": [
+  [
+   "20",
+   "100",
+   "1",
+   "2"
+  ],
+  [
+   "500",
+   "5000",
+   "5",
+   "20"
+  ],
+  [
+   "不限",
+   "不限",
+   "不限",
+   "不限"
+  ]
+ ],
+ "pid": "8328",
+ "scene": "saas",
+ "sums_skip_prefix": [
+  "docs/"
+ ],
+ "sums_skip_note": "docs/ 是每次运行都会重写的日志与由日志生成的验收说明，进 zip 供人看但不进 SHA256SUMS（否则买家跑一遍测试校验和必 mismatch）"
+}
